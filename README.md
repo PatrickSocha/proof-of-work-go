@@ -1,7 +1,7 @@
 # Proof of Work in Go/JS for web forms.
 
 It seems we can't have anything nice these days, so here's a little POW library 
-in Go with a little JS that you can use with varying memory store options.
+in Go with a little JS that you can use with various memory store options.
 
 Server issues an HMAC-signed challenge; the browser brute-forces a counter
 until `SHA256(challenge:counter)` has `difficulty` leading zero hex chars;
