@@ -1,7 +1,12 @@
-# Proof of Work in Go/JS for web forms.
+# Proof of Work in Go with JS helper for web forms.
 
 It seems we can't have anything nice these days, so here's a little POW library 
 in Go with a little JS that you can use with various memory store options.
+
+<center>
+    <img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/348ceca6-5730-4ec5-b6b0-a6796aa4fd74" />
+</center>
+
 
 Server issues an HMAC-signed challenge; the browser brute-forces a counter
 until `SHA256(challenge:counter)` has `difficulty` leading zero hex chars;
