@@ -22,7 +22,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/example/pow"
+	"github.com/PatrickSocha/proof-of-work-go"
 )
 
 var secret = []byte("change-me-to-a-long-random-secret")

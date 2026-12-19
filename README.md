@@ -11,7 +11,7 @@ Pass an optional `Store` to make each challenge single-use.
 Go 1.21+, stdlib only in the core package.
 
 ```go
-import "https://github.com/PatrickSocha/proof-of-work-go"
+import "github.com/PatrickSocha/proof-of-work-go"
 ```
 
 ## Server
